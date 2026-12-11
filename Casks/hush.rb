@@ -11,7 +11,7 @@
 #   * `depends_on macos: ">= :ventura"` is deprecated in favour of the bare version symbol.
 cask "hush" do
   version "0.1.0"
-  sha256 arm: "f24ffb12444650562ea0c65d5ea2a482f72466f61bc1ada4944c5b46e83b1195"
+  sha256 arm: "da4de07694521e0f8eaf24af7bdece903131fa56dc0d1c50123a7ba46804ea3f"
 
   on_arm do
     url "https://github.com/Simon-He95/hush-releases/releases/download/v#{version}/hush-#{version}-arm64.zip"
